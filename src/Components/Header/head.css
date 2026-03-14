@@ -1,0 +1,21 @@
+.header{
+    margin: 0px 60px;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.first-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.first-section h1
+{
+    margin: 0;
+    padding-right: 50px;
+}
+.first-section .links Link{
+    padding-left: 20px;
+}
